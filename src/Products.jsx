@@ -20,7 +20,7 @@ function Products() {
            <h1 className="text-[30px] tracking-widest font-mono text-center mb-[100px]">Apple</h1>
            <div className="flex px-4 pb-3 gap-2 overflow-x-auto snap-x snap-mandatory [scrollbar-width:none] [&::-webkit-scrollbar]:hidden md:grid md:grid-cols-4 md:overflow-visible md:snap-none md:px-[50px] md:pb-0 ">
               <div className="snap-start shrink-0 basis-[70%] sm:basis-[45%] md:basis-auto md:shrink  ">
-                <img src={img1} alt="" className="w-[350px] mb-[30px]" />
+                <img src={img1} alt="" className="w-[350px] mb-[30px] pt-[]" />
                 <p className="text-stone-700 tracking-widest ml-[80px] font-mono">Iphone 18 pro max</p>
                 <p className="text-stone-500 tracking-widest ml-[110px] font-mono">160,000 EGP</p>
               </div>
